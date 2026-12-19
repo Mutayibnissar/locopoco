@@ -1,0 +1,5 @@
+# Local development and secrets
+.env
+.env.*
+!.env.example
+.DS_Store
