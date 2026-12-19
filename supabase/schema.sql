@@ -225,7 +225,9 @@ grant select on public.listings to anon, authenticated;
 grant select on public.business_profiles to anon, authenticated;
 grant insert, delete on public.listings to authenticated;
 grant insert, select, update on public.business_profiles to authenticated;
-grant insert, select, update on public.enquiries to authenticated;
+grant insert, select on public.enquiries to authenticated;
+revoke update on public.enquiries from authenticated;
+grant update (status) on public.enquiries to authenticated;
 grant select, insert, delete on public.saved_listings to authenticated;
 grant select, insert on public.reports to authenticated;
 
